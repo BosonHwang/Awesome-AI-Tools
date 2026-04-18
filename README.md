@@ -1,6 +1,6 @@
-# Human Skills
+# Awesome AI Tools for your reference
 
-A curated list of practical human skills and resources for the AI era.
+A curated list of practical resources for the AI era.
 
 ---
 
