@@ -6,16 +6,15 @@ A curated list of practical human skills and resources for the AI era.
 
 ## Contents
 
-- [AI & Tools](#ai--tools)
-- [Research & Learning](#research--learning)
-- [Thinking & Decision Making](#thinking--decision-making)
-- [Communication](#communication)
+- [Cheap Tokens](#cheap-tokens)
+- [Research](#research)
+- [Paper Reading](#paper-reading)
 - [Productivity & Organization](#productivity--organization)
-- [Creation](#creation)
+- [Tutorials](#tutorials)
 
 ---
 
-## AI & Tools
+## Cheap Tokens
 
 - [FoxCode](https://foxcode.rjj.cc/) - Cheap LLM tokens and API access
 - [API2D](https://api2d.com/) - LLM API proxy platform
@@ -23,10 +22,15 @@ A curated list of practical human skills and resources for the AI era.
 
 ---
 
-## Research & Learning
+## Research
 
 - [Scholar Inbox](https://www.scholar-inbox.com/) - Daily personalized paper recommendations
 - [AI Scientist](https://github.com/SakanaAI/AI-Scientist) - Automated research workflow system
+
+## Paper Reading
+
+- [AlphaXiv](https://www.alphaxiv.org) — *A refined interface for browsing and reading arXiv papers with improved structure and clarity*
+- [ExplainPaper](https://www.explainpaper.com/) — *AI-powered assistant for breaking down and interpreting complex academic papers*
 
 ---
 
@@ -36,6 +40,6 @@ A curated list of practical human skills and resources for the AI era.
 
 ---
 
-## Development & Code
+## Tutorials
 
 - [Awesome OpenClaw Use Cases](https://github.com/hesamsheikh/awesome-openclaw-usecases) - OpenClaw examples and workflows
