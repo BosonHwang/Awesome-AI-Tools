@@ -10,6 +10,7 @@ A curated list of practical resources for the AI era.
 - [Research](#research)
 - [Paper Reading](#paper-reading)
 - [Productivity & Organization](#productivity--organization)
+- [Testing & QA](#testing--qa)
 - [Tutorials](#tutorials)
 
 ---
@@ -37,6 +38,10 @@ A curated list of practical resources for the AI era.
 ## Productivity & Organization
 
 - [MinerU](https://mineru.net/) - Universal document parsing solution
+
+## Testing & QA
+
+- [Agent QA](https://github.com/vostride/agent-qa) - AI-assisted browser QA CLI that runs web journeys and captures reviewable evidence; the package is free, while configured AI providers may charge for usage
 
 ---
 
