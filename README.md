@@ -37,6 +37,7 @@ A curated list of practical resources for the AI era.
 ## Productivity & Organization
 
 - [MinerU](https://mineru.net/) - Universal document parsing solution
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.
 
 ---
 
