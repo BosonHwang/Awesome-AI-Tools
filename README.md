@@ -16,6 +16,8 @@ A curated list of practical resources for the AI era.
 
 ## Cheap Tokens
 
+- [SealedIn](https://sealedin.ai/models) - Privacy-focused AI router with no registration, uncensored models and abliterated routes; prepaid inference and free MCP model, pricing and documentation discovery.
+
 - [FoxCode](https://foxcode.rjj.cc/) - Cheap LLM tokens and API access
 - [API2D](https://api2d.com/) - LLM API proxy platform
 - [XiaoAI Plus](https://xiaoai.plus/) - Large model API aggregation platform
