@@ -37,6 +37,7 @@ A curated list of practical resources for the AI era.
 ## Productivity & Organization
 
 - [MinerU](https://mineru.net/) - Universal document parsing solution
+- [ReMynd](https://remyndai.com/) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
 
 ---
 
